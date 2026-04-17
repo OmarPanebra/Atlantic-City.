@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlantic City — SGAC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="toast-container" id="toasts"></div>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header>
+    <div class="header-inner">
+        <div style="display:flex;align-items:center;gap:32px;">
+            <a class="logo" href="#" onclick="location.reload()">
+                <div class="logo-icon">AC</div>
+                <div>
+                    <div class="logo-text">ATLANTIC CITY</div>
+                    <div class="logo-sub">SGAC · Casino & Sports</div>
+                </div>
+            </a>
+            <nav>
+                <a href="#promociones">Promociones</a>
+                <a href="#entidades">Módulos</a>
+                <a href="#juegos">Sala de Juegos</a>
+                <a href="#reportes">Reportes</a>
+                <a href="#quejas">Consultas</a>
+            </nav>
+        </div>
+        <div class="header-actions">
+            <button class="hamburger" onclick="document.querySelector('nav').style.display=document.querySelector('nav').style.display==='flex'?'none':'flex'">
+                <i class="fas fa-bars"></i>
+            </button>
+            <button class="btn btn-ghost" onclick="openModal('login')">Ingresar</button>
+            <button class="btn btn-gold" onclick="openModal('register')">Registrarse</button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div>
+            <div class="hero-tag fade-in">
+                <i class="fas fa-bolt"></i> Bienvenidos
+            </div>
+            <h1 class="fade-in stagger-1">Atlantic<br><em>City</em><br>Casino & Sports</h1>
+            <p class="fade-in stagger-2">Bienvenido a Atlantic City, donde la diversión y el entretenimiento se encuentran con la excelencia en servicio.</p>
+            <div class="hero-actions fade-in stagger-3">
+                <button class="btn btn-gold" onclick="openModal('register')">Crear Cuenta</button>
+                <button class="btn btn-ghost" onclick="document.getElementById('entidades').scrollIntoView({behavior:'smooth'})">Explorar Módulos</button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card fade-in stagger-1">
+                <div class="stat-value">1,200<span>+</span></div>
+                <div class="stat-label">Empleados</div>
+            </div>
+            <div class="stat-card fade-in stagger-2">
+                <div class="stat-value">24<span>/7</span></div>
+                <div class="stat-label">Disponibilidad</div>
+            </div>
+            <div class="stat-card fade-in stagger-3">
+                <div class="stat-value">7</div>
+                <div class="stat-label">Áreas Integradas</div>
+            </div>
+            <div class="stat-card fade-in stagger-4">
+                <div class="stat-value">100<span>%</span></div>
+                <div class="stat-label">Data Centralizada</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ PROMOCIONES ═══════════ -->
+    <section id="promociones">
+        <div class="section-label">Promociones Vigentes</div>
+        <div class="section-title">Ofertas personalizadas</div>
+        <div class="promos-grid">
+            <div class="promo-card promo-red fade-in stagger-1">
+                <div class="promo-icon"><i class="fas fa-gift"></i></div>
+                <h3>Bono de Bienvenida</h3>
+                <p>Duplicamos tu primer depósito hasta S/ 500. Válido para nuevos registros en la plataforma SGAC.</p>
+                <div class="promo-badge">Activo · Hasta 30/04</div>
+            </div>
+            <div class="promo-card promo-gold fade-in stagger-2">
+                <div class="promo-icon"><i class="fas fa-crown"></i></div>
+                <h3>Multiplicador Gold</h3>
+                <p>Gana el doble de puntos en máquinas tragamonedas seleccionadas. Exclusivo para miembros Gold y superiores.</p>
+                <div class="promo-badge">Solo Miembros Gold</div>
+            </div>
+            <div class="promo-card promo-blue fade-in stagger-3">
+                <div class="promo-icon"><i class="fas fa-clock"></i></div>
+                <h3>Happy Hour</h3>
+                <p>Bebidas y jugadas gratis de 6:00 PM a 8:00 PM todos los viernes. Presenta tu membresía vigente.</p>
+                <div class="promo-badge">Viernes · Hoy</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ / MODULOS ═══════════ -->
+    <section id="entidades">
+        <div class="section-title">Modulos del sistema</div>
+        <div class="entities-grid">
+            <div class="entity-card fade-in stagger-1">
+                <div class="entity-icon"><i class="fas fa-users"></i></div>
+                <h3>Clientes</h3>
+                <p>Registro y gestión centralizada</p>
+            </div>
+            <div class="entity-card fade-in stagger-2">
+                <div class="entity-icon"><i class="fas fa-id-badge"></i></div>
+                <h3>Empleados</h3>
+                <p>Personal de todas las áreas</p>
+            </div>
+            <div class="entity-card fade-in stagger-3">
+                <div class="entity-icon"><i class="fas fa-comments"></i></div>
+                <h3>Interacciones</h3>
+                <p>Historial de comunicaciones</p>
+            </div>
+            <div class="entity-card fade-in stagger-4">
+                <div class="entity-icon"><i class="fas fa-star"></i></div>
+                <h3>Membresías</h3>
+                <p>Niveles y beneficios</p>
+            </div>
+            <div class="entity-card fade-in stagger-1">
+                <div class="entity-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3>Visitas</h3>
+                <p>Registro de asistencia</p>
+            </div>
+            <div class="entity-card fade-in stagger-2">
+                <div class="entity-icon"><i class="fas fa-bookmark"></i></div>
+                <h3>Reservas</h3>
+                <p>Mesas y eventos</p>
+            </div>
+            <div class="entity-card fade-in stagger-3">
+                <div class="entity-icon"><i class="fas fa-tags"></i></div>
+                <h3>Promociones</h3>
+                <p>Campañas segmentadas</p>
+            </div>
+            <div class="entity-card fade-in stagger-4">
+                <div class="entity-icon"><i class="fas fa-headset"></i></div>
+                <h3>Quejas</h3>
+                <p>Soporte y consultas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ GAMES ═══════════ -->
+    <section id="juegos">
+        <div class="section-label">Casino</div>
+        <div class="section-title">Sala de Juegos</div>
+        <div class="section-desc">Experiencias de entretenimiento de primer nivel.</div>
+        <div class="games-grid">
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=600&h=800&fit=crop" alt="Ruleta" loading="lazy">
+                <div class="game-overlay">
+                    <span class="game-badge badge-live">LIVE</span>
+                    <h3>Ruleta Luxe</h3>
+                    <button class="game-play-btn">Jugar Ahora</button>
+                </div>
+            </div>
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=600&h=800&fit=crop" alt="Slots" loading="lazy">
+                <div class="game-overlay">
+                    <span class="game-badge badge-hot">HOT</span>
+                    <h3>Diamond Slots</h3>
+                    <button class="game-play-btn">Girar</button>
+                </div>
+            </div>
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?w=600&h=800&fit=crop" alt="Poker" loading="lazy">
+                <div class="game-overlay">
+                    <span class="game-badge badge-pro">PRO</span>
+                    <h3>Poker Texas</h3>
+                    <button class="game-play-btn">Entrar</button>
+                </div>
+            </div>
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1529480780361-c8cb81eb5735?w=600&h=800&fit=crop" alt="Blackjack" loading="lazy">
+                <div class="game-overlay">
+                    <span class="game-badge badge-vip">VIP</span>
+                    <h3>Blackjack</h3>
+                    <button class="game-play-btn">Jugar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ DASHBOARD ═══════════ -->
+    <section id="dashboard">
+        <div class="section-label">Panel del Cliente</div>
+        <div class="section-title">Tu membresía y actividad</div>
+        <div class="section-desc">Consulta tu nivel de membresía, puntos acumulados e historial completo de visitas, reservas e interacciones.</div>
+        <div class="dashboard">
+            <!-- Membership Panel -->
+            <div class="membership-panel">
+                <div class="membership-tier">Socio Gold</div>
+                <div class="membership-name">Carlos Martínez · DNI 45872310</div>
+                <div class="points-row">
+                    <span class="points-label">Puntos Acumulados</span>
+                    <span class="points-value">12,450</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+                <div class="progress-hint">3,550 pts para nivel Platinum</div>
+                <div class="membership-dates">
+                    <div class="date-item">
+                        <label>Inicio</label>
+                        <span>15/01/2026</span>
+                    </div>
+                    <div class="date-item">
+                        <label>Vencimiento</label>
+                        <span>15/01/2027</span>
+                    </div>
+                </div>
+                <div class="status-badge status-active">Activo</div>
+            </div>
+
+            <!-- History Panel -->
+            <div class="history-panel">
+                <div class="history-header">
+                    <h3><i class="fas fa-history" style="color:var(--gold);margin-right:8px;"></i>Historial de Actividad</h3>
+                    <div class="history-tabs">
+                        <button class="history-tab active" onclick="filterHistory('all', this)">Todo</button>
+                        <button class="history-tab" onclick="filterHistory('visita', this)">Visitas</button>
+                        <button class="history-tab" onclick="filterHistory('reserva', this)">Reservas</button>
+                        <button class="history-tab" onclick="filterHistory('interaccion', this)">Interacciones</button>
+                    </div>
+                </div>
+                <div class="history-list" id="history-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ REPORTES ═══════════ -->
+    <section id="reportes">
+        <div class="section-label">Business Intelligence</div>
+        <div class="section-title">Reportes en tiempo real</div>
+        <div class="section-desc">Interactua con nostros.</div>
+        <div class="reports-grid">
+            <div class="report-card fade-in stagger-1">
+                <div class="report-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>Flujo de Clientes</h3>
+                <p>Análisis de visitas diarias, horarios pico y tendencias de afluencia por sede y zona.</p>
+            </div>
+            <div class="report-card fade-in stagger-2">
+                <div class="report-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Eficacia Promocional</h3>
+                <p>Métricas de conversión, canje y ROI de cada campaña promocional segmentada.</p>
+            </div>
+            <div class="report-card fade-in stagger-3">
+                <div class="report-icon"><i class="fas fa-users-cog"></i></div>
+                <h3>Segmentación de Clientes</h3>
+                <p>Perfiles de consumo, niveles de membresía y patrones de comportamiento.</p>
+            </div>
+            <div class="report-card fade-in stagger-1">
+                <div class="report-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <h3>Gestión de Quejas</h3>
+                <p>Tiempos de resolución, categorización y seguimiento de incidencias por área.</p>
+            </div>
+            <div class="report-card fade-in stagger-2">
+                <div class="report-icon"><i class="fas fa-dollar-sign"></i></div>
+                <h3>Consumo y Facturación</h3>
+                <p>Ingresos por zona, servicio y tipo de cliente con comparativas mensuales.</p>
+            </div>
+            <div class="report-card fade-in stagger-3">
+                <div class="report-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Auditoría y Logs</h3>
+                <p>Registro de actividad del sistema, accesos y operaciones para control interno.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ QUEJAS ═══════════ -->
+    <section id="quejas">
+        <div class="section-label">Soporte al Cliente</div>
+        <div class="section-title">Quejas y Consultas</div>
+        <div class="section-desc">Registra tus consultas o reclamos directamente. Cada caso genera un codigo automático y notifica al personal administrativo.</div>
+        <div class="complaints-section">
+            <div class="complaint-form-card">
+                <h3 style="font-size:16px;font-weight:700;margin-bottom:20px;"><i class="fas fa-pen" style="color:var(--gold);margin-right:8px;"></i>Nuevo Registro</h3>
+                <div class="form-group">
+                    <label>Tipo</label>
+                    <select class="select" id="complaint-type">
+                        <option value="queja">Queja</option>
+                        <option value="consulta">Consulta</option>
+                        <option value="sugerencia">Sugerencia</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Descripción</label>
+                    <textarea class="textarea" id="complaint-desc" placeholder="Describe tu queja, consulta o sugerencia..."></textarea>
+                </div>
+                <button class="btn btn-gold" style="width:100%;" onclick="submitComplaint()">Enviar</button>
+            </div>
+            <div class="complaint-list-card">
+                <h3 style="font-size:16px;font-weight:700;margin-bottom:20px;"><i class="fas fa-list-ul" style="color:var(--gold);margin-right:8px;"></i>Mis Registros</h3>
+                <div id="complaint-list"></div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+    <div class="footer-inner">
+        <p>&copy; 2026 Atlantic City — Sistema de Gestión y Administración Centralizada (SGAC) v1.6</p>
+        <div class="footer-links">
+            <a href="#">Privacidad</a>
+            <a href="#">Términos</a>
+            <a href="#">Soporte</a>
+            <a href="#" style="display:flex;align-items:center;gap:6px;"><i class="fas fa-globe"></i> ES / EN</a>
+        </div>
+    </div>
+</footer>
+
+<!-- ═══════════ LOGIN MODAL ═══════════ -->
+<div class="modal-overlay" id="modal-login">
+    <div class="modal">
+        <button class="modal-close" onclick="closeAllModals()">&times;</button>
+        <h2 style="color:var(--gold);">Bienvenido</h2>
+        <p class="modal-sub">Ingresa con tu DNI y contraseña para acceder al sistema.</p>
+        <div class="form-group">
+            <label>DNI o Usuario</label>
+            <input type="text" class="input" id="login-dni" placeholder="Ej: 45872310">
+        </div>
+        <div class="form-group">
+            <label>Contraseña</label>
+            <input type="password" class="input" id="login-pass" placeholder="••••••••">
+        </div>
+        <button class="btn btn-gold" style="width:100%;margin-top:8px;" onclick="handleLogin()">Ingresar</button>
+        <div class="modal-switch">¿No tienes cuenta? <a onclick="switchModal('register')">Regístrate aquí</a></div>
+    </div>
+</div>
+
+<!-- ═══════════ REGISTER MODAL ═══════════ -->
+<div class="modal-overlay" id="modal-register">
+    <div class="modal">
+        <button class="modal-close" onclick="closeAllModals()">&times;</button>
+        <h2>Crear Cuenta</h2>
+        <p class="modal-sub">Regístrate para acceder a promociones exclusivas, membresías y más.</p>
+        <div class="form-row">
+            <div class="form-group">
+                <label>Nombres</label>
+                <input type="text" class="input" id="reg-nombres" placeholder="Juan Carlos">
+            </div>
+            <div class="form-group">
+                <label>Apellidos</label>
+                <input type="text" class="input" id="reg-apellidos" placeholder="Paredes López">
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label>DNI</label>
+                <input type="text" class="input" id="reg-dni" maxlength="8" placeholder="45872310">
+                <div class="error-msg" id="err-dni">El DNI debe tener 8 dígitos.</div>
+            </div>
+            <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" class="input" id="reg-telf" placeholder="987654321">
+            </div>
+        </div>
+        <div class="form-group">
+            <label>Correo Electrónico</label>
+            <input type="email" class="input" id="reg-email" placeholder="correo@ejemplo.com">
+            <div class="error-msg" id="err-email">Ingresa un correo válido.</div>
+        </div>
+        <div class="form-group">
+            <label>Fecha de Nacimiento</label>
+            <input type="date" class="input" id="reg-fecha">
+            <div class="error-msg" id="err-age">Debes ser mayor de 18 años para registrarte.</div>
+        </div>
+        <hr class="divider">
+        <div class="form-group">
+            <label>Nombre de Usuario</label>
+            <input type="text" class="input" id="reg-user" placeholder="juancarlos26">
+        </div>
+        <div class="form-group">
+            <label>Contraseña</label>
+            <input type="password" class="input" id="reg-pass" placeholder="Mínimo 6 caracteres">
+        </div>
+        <button class="btn btn-red" style="width:100%;margin-top:8px;background:var(--red);color:white;" onclick="handleRegister()">Finalizar Registro</button>
+        <div class="modal-switch">¿Ya tienes cuenta? <a onclick="switchModal('login')">Inicia sesión</a></div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
